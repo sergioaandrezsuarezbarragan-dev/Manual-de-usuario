@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Usuario</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    display:flex;
+    background:#f4f7fb;
+}
+
+/* ===== Barra lateral ===== */
+
+aside{
+    width:260px;
+    height:100vh;
+    background:linear-gradient(180deg,#1d3557,#274c77);
+    color:white;
+    position:fixed;
+    padding:30px;
+}
+
+aside h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:30px;
+}
+
+aside ul{
+    list-style:none;
+}
+
+aside ul li{
+    margin:18px 0;
+}
+
+aside ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+aside ul li a:hover{
+    color:#ffd166;
+}
+
+/* ===== Contenido ===== */
+
+main{
+    margin-left:280px;
+    padding:40px;
+    width:100%;
+}
+
+.hero{
+
+    background:linear-gradient(135deg,#457b9d,#1d3557);
+    color:white;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:35px;
+
+}
+
+.hero h2{
+    font-size:38px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* ===== Tarjetas ===== */
+
+.contenedor{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+.card h3{
+    color:#1d3557;
+    margin-bottom:15px;
+}
+
+.card ul{
+    margin-left:20px;
+}
+
+.card table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+
+}
+
+.card table th{
+
+    background:#1d3557;
+    color:white;
+    padding:10px;
+
+}
+
+.card table td{
+
+    border:1px solid #ccc;
+    padding:10px;
+
+}
+
+footer{
+
+    margin-top:40px;
+    text-align:center;
+    color:#666;
+
+}
+
+@media(max-width:900px){
+
+aside{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+main{
+    margin-left:0;
+}
+
+body{
+    display:block;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<aside>
+
+<h1>📘 Manual</h1>
+
+<ul>
+
+<li><a href="#que">🏠 Inicio</a></li>
+<li><a href="#importancia">⭐ Importancia</a></li>
+<li><a href="#partes">📄 Partes</a></li>
+<li><a href="#ventajas">✅ Ventajas</a></li>
+<li><a href="#recomendaciones">💡 Recomendaciones</a></li>
+<li><a href="#conclusion">🎯 Conclusión</a></li>
+
+</ul>
+
+</aside>
+
+<main>
+
+<section class="hero">
+
+<h2>Manual de Usuario</h2>
+
+<p>
+
+El manual de usuario es un documento que explica el funcionamiento de un programa,
+sistema o aplicación mediante instrucciones claras y organizadas. Su objetivo es
+ayudar al usuario a utilizar correctamente todas las funciones disponibles.
+
+</p>
+
+</section>
+
+<div class="contenedor">
+
+<div class="card" id="que">
+
+<h3>📖 ¿Qué es un Manual de Usuario?</h3>
+
+<p>
+
+Es un documento elaborado para orientar al usuario en el uso correcto de un
+software, una aplicación o cualquier sistema. Contiene instrucciones paso a paso,
+explicaciones de cada función y soluciones para los problemas más comunes.
+
+</p>
+
+</div>
+
+<div class="card" id="importancia">
+
+<h3>⭐ ¿Por qué es importante?</h3>
+
+<ul>
+
+<li>Facilita el aprendizaje.</li>
+
+<li>Reduce errores.</li>
+
+<li>Explica todas las funciones.</li>
+
+<li>Disminuye el soporte técnico.</li>
+
+<li>Mejora la experiencia del usuario.</li>
+
+</ul>
+
+</div>
+
+<div class="card" id="partes">
+
+<h3>📄 Partes del Manual</h3>
+
+<table>
+
+<tr>
+
+<th>Parte</th>
+
+<th>Descripción</th>
+
+</tr>
+
+<tr>
+
+<td>Introducción</td>
+
+<td>Presenta el objetivo del manual.</td>
+
+</tr>
+
+<tr>
+
+<td>Instalación</td>
+
+<td>Explica cómo instalar el sistema.</td>
+
+</tr>
+
+<tr>
+
+<td>Uso</td>
+
+<td>Describe el funcionamiento.</td>
+
+</tr>
+
+<tr>
+
+<td>Errores</td>
+
+<td>Indica soluciones comunes.</td>
+
+</tr>
+
+<tr>
+
+<td>Contacto</td>
+
+<td>Información del soporte técnico.</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card" id="ventajas">
+
+<h3>✅ Ventajas</h3>
+
+<ul>
+
+<li>Aprendizaje rápido.</li>
+
+<li>Información organizada.</li>
+
+<li>Menos errores.</li>
+
+<li>Mayor productividad.</li>
+
+<li>Consulta permanente.</li>
+
+<li>Mejor experiencia del usuario.</li>
+
+</ul>
+
+</div>
+
+<div class="card" id="recomendaciones">
+
+<h3>💡 Recomendaciones</h3>
+
+<ul>
+
+<li>Utilizar lenguaje sencillo.</li>
+
+<li>Agregar imágenes.</li>
+
+<li>Explicar paso a paso.</li>
+
+<li>Mantener el manual actualizado.</li>
+
+<li>Organizar la información por temas.</li>
+
+</ul>
+
+</div>
+
+<div class="card" id="conclusion">
+
+<h3>🎯 Conclusión</h3>
+
+<p>
+
+El manual de usuario es una herramienta indispensable para que cualquier persona
+pueda aprender a utilizar un sistema de manera rápida y correcta. Gracias a este
+documento es posible conocer todas las funciones disponibles y resolver dudas
+sin depender constantemente del soporte técnico.
+
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Desarrollado en HTML y CSS</h3>
+
+<p>Proyecto - Manual de Usuario</p>
+
+</footer>
+
+</main>
+
+</body>
+</html>
